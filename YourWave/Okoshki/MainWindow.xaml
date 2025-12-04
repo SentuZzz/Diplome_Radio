@@ -1,0 +1,121 @@
+﻿<Window x:Class="YourWave.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:svl="clr-namespace:WPFSoundVisualizationLib;assembly=WPFSoundVisualizationLib"
+        xmlns:gif="http://wpfanimatedgif.codeplex.com"
+        xmlns:local="clr-namespace:YourWave"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize">
+    <Grid Background="#FF2E2E2E">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="215*"/>
+            <RowDefinition Height="69*"/>
+            <RowDefinition Height="166*"/>
+        </Grid.RowDefinitions>
+
+
+        <Grid Margin="0,0,0,6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="709*"/>
+                <ColumnDefinition Width="91*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Background="#FF424141" Margin="66,10,10,2" CornerRadius="10">
+                <svl:SpectrumAnalyzer x:Name="Waveform"  BarCount="15"  FFTComplexity="FFT16384"/>
+            </Border>
+
+
+            <StackPanel Margin="0,0,648,0">
+                <Image Source="/Resourses/Image/Logo.png" HorizontalAlignment="Left" Stretch="Fill" VerticalAlignment="Top"/>
+                <Button x:Name="ExitButton" Margin="10" Background="#FFFFD500" BorderBrush="#FFFFD500" Height="134" Cursor="Hand" Click="ExitButton_Click">
+                    <TextBlock Text="ВЫХОД" TextWrapping="Wrap" VerticalAlignment="Center" HorizontalAlignment="Center" Width="10" Height="96"/>
+                </Button>
+            </StackPanel>
+
+            <Button Grid.Column="1" Background="#FFFFD500" Content="🔍︎" FontSize="15" Margin="10,175,10,2" Click="Button_Click_1" BorderBrush="{x:Null}" Foreground="#DD000000"/>
+
+            <Border CornerRadius="10" Margin="10,44,10,49" Grid.Row="0" Grid.Column="1" Background="#FFFFD500">
+                <Slider x:Name="VolumeSlider" Orientation="Vertical" HorizontalAlignment="Center" Margin="10" DragEnter="Slider_DragEnter" ValueChanged="Slider_ValueChanged" Foreground="#DD000000" Value="5"/>
+            </Border>
+
+            <Button HorizontalContentAlignment="Center" Padding="0" x:Name="CloseButton" Grid.Column="1" VerticalAlignment="Top" Height="29" Margin="50,10,10,0" Content="X" FontSize="15" Background="#FFFFD500" Click="CloseButton_Click" Foreground="#DD000000" BorderBrush="{x:Null}"/>
+            <Button Padding="0" x:Name="MinimizeButton" VerticalAlignment="Top" Height="29" Margin="10,10,53,0" HorizontalContentAlignment="Center" VerticalContentAlignment="Top" Content="-" FontSize="20" Background="#FFFFD500" Click="MinimizeButton_Click" Foreground="#DD000000" BorderBrush="{x:Null}" Grid.Column="1"/>
+
+        </Grid>
+
+        <Border CornerRadius="10" Grid.Row="2" Background="#FFFFD500" Margin="10,0,10,10">
+            <ScrollViewer Margin="10,0,10,10" HorizontalScrollBarVisibility="Visible" VerticalScrollBarVisibility="Disabled">
+                <ItemsControl x:Name="RadioItemsControl">
+
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Uid="{Binding Id}" Width="148"  Height="127"  Margin="3">
+
+                                <StackPanel Orientation="Vertical">
+                                    <Button Height="90" Width="90" Margin="2" Uid="{Binding Id}" Background="{Binding Pic}" Click="Button_Click_5" Loaded="Button_Loaded" />
+                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                        <Label Uid="{Binding Id}" FontFamily="Disket Mono" Content="{Binding Wave_Name}" HorizontalContentAlignment="Center" Foreground="Black" VerticalAlignment="Center"/>
+                                        <Button Uid="{Binding Id}" Padding="0" FontSize="10" Content="X" Width="20" Height="20" Click="Button_Click_6" />
+                                    </StackPanel>
+                                    
+                                </StackPanel>
+
+                                
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="231*"/>
+                <ColumnDefinition Width="89*"/>
+                <ColumnDefinition Width="160*"/>
+                <ColumnDefinition Width="89*"/>
+                <ColumnDefinition Width="231*"/>
+            </Grid.ColumnDefinitions>
+
+            <!--<Button Name="BackButton" Content="⏮️" FontSize="25" Grid.Column="1" Margin="10,10,10,10" Background="#FFFFD500" Click="Button_Click" FontStretch="Normal" Foreground="#DD000000" BorderBrush="{x:Null}"/>-->
+
+            <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Grid.Column="2">
+                <Button Name="PlayButton" Content="⏸️" FontSize="18"  Margin="10" Background="#FFFFD500" Click="PlayButton_Click" BorderBrush="{x:Null}" Foreground="#DD000000" Height="44"/>
+                <Button Name="StopButton" Content="🔳" FontSize="18"  Margin="10" Background="#FFFFD500" Click="StopButton_Click" BorderBrush="{x:Null}" Foreground="#DD000000" Height="44"/>
+            </StackPanel>
+
+            <!--<Button Name="NextButton" Content="⏭️" FontSize="25" Grid.Column="3" Background="#FFFFD500" Margin="10,10,10,10" BorderBrush="{x:Null}" Foreground="#DD000000"/>-->
+            <Button Name="AddRadioButton" Content="Добавить волну" Margin="10" FontFamily="Disket Mono" Background="#FFFFD500" FontSize="15" Click="AddRadioButton_Click" Cursor="Hand" BorderBrush="{x:Null}" Foreground="#DD000000"/>
+            <Button Name="LibButton" Content="Библиотека" Grid.Column="4" FontFamily="Disket Mono" Margin="10" FontSize="15" Background="#FFFFD500" Click="LibButton_Click" BorderBrush="{x:Null}" Foreground="#DD000000"/>
+        </Grid>
+
+        <Border Name="AddWavePanel" CornerRadius="5" Grid.Row="2" Background="#FF424141" Margin="10,0,10,10" Visibility="Hidden"  >
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <Label Content="Ссылка:" FontFamily="Disket Mono" Foreground="#FFFFD500" FontSize="15" VerticalAlignment="Center"/>
+                <TextBox x:Name="URLbox" FontFamily="Disket Mono" Margin="80,10,390,5" Background="#FF7D7D7D"/>
+                <Label Content="Название:" FontFamily="Disket Mono" Foreground="#FFFFD500" FontSize="15" VerticalAlignment="Center" Margin="395,0,278,0"/>
+                <TextBox x:Name="NameBox" FontFamily="Disket Mono" Margin="500,10,10,5" Background="#FF7D7D7D"/>
+                <Button Grid.Row="1" Margin="500 7 10 7" Content="Добавить" FontFamily="Disket Mono" FontSize="15" Background="#FFFFD500" Click="Button_Click_4" BorderBrush="{x:Null}" Foreground="#DD000000"/>
+                <Button Grid.Row="2" Margin="500 7 10 7" Content="Отмена" FontFamily="Disket Mono" FontSize="15" Background="#FFFFD500" Click="Button_Click_2" BorderBrush="{x:Null}" Foreground="#DD000000"/>
+                <Button Grid.Row="1" Margin="10 7 500 7" Content="Добавить изображение" FontFamily="Disket Mono" FontSize="15" Background="#FFFFD500" Click="Button_Click_3" BorderBrush="{x:Null}" Foreground="#DD000000"/>
+                <Label x:Name="ChosenPic" Grid.Row="2" FontFamily="Disket Mono" Foreground="#FFFFD500" Width="300" HorizontalAlignment="Left" VerticalAlignment="Center" FontSize="10" Content="Выбрано: "/>
+                <Image Grid.Row="1" Grid.RowSpan="2" gif:ImageBehavior.RepeatBehavior="Forever" gif:ImageBehavior.AnimatedSource="/Resourses/Image/Loading.gif" Margin="10" Width="70" Height="70"/>
+            </Grid>
+        </Border>
+
+    </Grid>
+</Window>

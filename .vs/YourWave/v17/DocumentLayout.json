@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\yourwave\\okoshki\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|solutionrelative:yourwave\\okoshki\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|c:\\users\\\u0430\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\desktop\\\u0437\u0430\u0449\u0438\u0442\u044B\\\u0437\u0430\u0449\u0438\u0442\u0430 2023\\\u043C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\programs\\yourwave\\yourwave\\okoshki\\librarywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|solutionrelative:yourwave\\okoshki\\librarywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\yourwave\\okoshki\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|solutionrelative:yourwave\\okoshki\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\yourwave\\okoshki\\librarywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|solutionrelative:yourwave\\okoshki\\librarywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\yourwave\\okoshki\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{66453AD8-60C4-4230-A18C-8AF471A3966B}|YourWave\\YourWave.csproj|solutionrelative:yourwave\\okoshki\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 282,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "YourWave\\Okoshki\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\LoginWindow.xaml",
+              "RelativeToolTip": "YourWave\\Okoshki\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-03T04:33:16.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\LibraryWindow.xaml",
+              "RelativeDocumentMoniker": "YourWave\\Okoshki\\LibraryWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\LibraryWindow.xaml",
+              "RelativeToolTip": "YourWave\\Okoshki\\LibraryWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-03T04:33:16.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "YourWave\\Okoshki\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\MainWindow.xaml.cs",
+              "RelativeToolTip": "YourWave\\Okoshki\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAsBAAAAAAAAAAAQwB0BAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T04:33:16.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "YourWave\\Okoshki\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\MainWindow.xaml",
+              "RelativeToolTip": "YourWave\\Okoshki\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-03T04:33:16.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\LibraryWindow.xaml.cs",
+              "RelativeDocumentMoniker": "YourWave\\Okoshki\\LibraryWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0434\u0440\u0438\u0430\u043D\u043E\u0432\u0430\\Desktop\\\u0417\u0410\u0429\u0418\u0422\u042B\\\u0417\u0410\u0429\u0418\u0422\u0410 2023\\\u041C\u0430\u043A\u0440\u0443\u0448\u0438\u043D\\Programs\\YourWave\\YourWave\\Okoshki\\LibraryWindow.xaml.cs",
+              "RelativeToolTip": "YourWave\\Okoshki\\LibraryWindow.xaml.cs",
+              "ViewState": "AQIAAIgBAAAAAAAAAAAkwJwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T04:33:17.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

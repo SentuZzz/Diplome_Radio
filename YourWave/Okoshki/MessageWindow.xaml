@@ -1,0 +1,23 @@
+﻿<Window x:Class="YourWave.Okoshki.MessageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:YourWave.Okoshki"
+        mc:Ignorable="d"
+        Title="MessageWindow" Height="300" Width="500" WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize" Background="{x:Null}" AllowsTransparency="True" >
+    <Grid>
+        <Border CornerRadius="35" Background="#FF2E2E2E" >
+            <Grid>
+                <Button Padding="0" x:Name="CloseButton" Height="29" Margin="453,19,20,252" Content="X" FontSize="15" Background="#FFFFD500" Click="CloseButton_Click" BorderBrush="{x:Null}" Cursor="Hand" Foreground="Black"/>
+                <Label Foreground="#FFFFD500"  Content="ВНИМАНИЕ!" FontSize="30" FontFamily="Disket Mono" Margin="23,14,273,248"/>
+                <Border Background="#FF424141" Margin="35,70,35,90" CornerRadius="15">
+                    <TextBlock x:Name="AttentionBlock" Margin="10" FontSize="15" Foreground="AntiqueWhite" FontFamily="Disket Mono" TextWrapping="Wrap"/>
+                </Border>
+                <Button x:Name="CancelButt" Margin="386,0,0,30" Content="Отмена" FontSize="10" Background="#FFFFD500" FontFamily="Disket Mono" Foreground="Black" BorderBrush="{x:Null}" Cursor="Hand" HorizontalAlignment="Left" Width="79" Height="32" VerticalAlignment="Bottom" Visibility="Hidden" Click="CancelButt_Click" />
+                <Button Margin="35,238,399,30" x:Name="OkeyButton" Content="OK" FontSize="15" Background="#FFFFD500" FontFamily="Disket Mono" Click="Button_Click" Foreground="Black" BorderBrush="{x:Null}" Cursor="Hand" Visibility="Hidden"/>
+                <Button Margin="217,238,217,30" x:Name="OkButton" Content="OK" FontSize="15" Background="#FFFFD500" FontFamily="Disket Mono" Foreground="Black" BorderBrush="{x:Null}" Cursor="Hand" Visibility="Hidden" Click="OkButton_Click" />
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
